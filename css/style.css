@@ -69,18 +69,91 @@
     font-size: small;
 }
 
-.table-data {
-    font-family: 'Roboto';
-    padding-top: 12px;
+.manual-table {
+    margin-top: -15px;
     padding-left: 60px;
+}
 
+.table-txt { 
+    font-family: 'Roboto';
+    font-size: large;
+    margin-left: 10px;
 }
 
 .true {
     color: rgb(72, 255, 182);
-    font-size: medium;
+    font-size: small;
     font-weight: 900;
-    padding: 2px 5px 3px 5px;
+    padding: 1.5px 3px 1.5px 4px;
     border: 2px solid rgb(72, 255, 182);
     border-radius: 50%;
+}
+
+.false {
+    color: rgb(194, 0, 0);
+    font-size: small;
+    font-weight: 900;
+    padding: 1.5px 3px 1.5px 4px;
+    border: 2px solid rgb(194, 0, 0);
+    border-radius: 50%;
+}
+
+.button-list-txt {
+    color: white;
+    font-size: 15px;
+    padding: 13px;
+}
+
+.bluebutton {
+    background-color: rgb(41, 171, 226);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
+}
+
+.violetbutton {
+    background-color: rgb(151, 98, 232);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
+}
+
+.greenbutton {
+    background-color: rgb(0, 199, 66);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
+}
+
+.orangebutton {
+    background-color: rgb(242, 158, 48);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
+}
+
+.pinkbutton {
+    background-color: rgb(226, 86, 161);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
+}
+
+.lightgreenbutton {
+    background-color: rgb(166, 204, 57);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
 }
