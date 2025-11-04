@@ -1,0 +1,23 @@
+#header {
+    background-color: white;
+    height: 80px;
+    margin: -8px -50px -10px -8px;
+    box-sizing: border-box;
+}
+
+#headerlogotxt {
+    margin-left: 70px;
+    margin-top: -60px;
+    font-family: 'Roboto'
+}
+
+.headerimg {
+    margin: 15px;
+}
+
+
+
+#body-style {
+    background-color: rgb(222, 222, 222);
+}
+
