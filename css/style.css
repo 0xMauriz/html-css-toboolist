@@ -61,7 +61,8 @@
 .table-titles {
     font-family: 'Roboto';
     font-size: 23px;
-    padding-top: 20px;
+    padding-top: 15px;
+    padding-bottom: 0px;
     padding-left: 60px;
 }
 
@@ -70,7 +71,7 @@
 }
 
 .manual-table {
-    margin-top: -15px;
+    margin-top: -10px;
     padding-left: 60px;
 }
 
@@ -102,6 +103,16 @@
     color: white;
     font-size: 15px;
     padding: 13px;
+}
+
+.nobutton {
+    background-color: rgba(255, 255, 255, 0);
+    color: rgb(255, 255, 255, 0);
+    border-radius: 10px;
+    border: 0px;
+    margin-top: 15px;
+    margin-left: 6px;
+    padding: 6px 8px 6px 8px;
 }
 
 .bluebutton {
