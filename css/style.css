@@ -27,7 +27,7 @@
     border: 0px;
     margin-top: 15px;
     margin-left: 40px;
-    padding: 8px 8px 8px 8px;
+    padding: 6px 8px 6px 8px;
 }
 
 #buttontxt {
@@ -40,8 +40,8 @@
     border-radius: 10px;
     border: 2px solid #e0e0e0;
     margin-top: 15px;
-    margin-left: 40px;
-    padding: 8px 8px 8px 8px;
+    margin-left: 5px;
+    padding: 5px 8px 5px 8px;
 }
 
 #buttontxt1 {
@@ -56,4 +56,31 @@
 
 .headerimg {
     margin: 15px;
+}
+
+.table-titles {
+    font-family: 'Roboto';
+    font-size: 23px;
+    padding-top: 20px;
+    padding-left: 60px;
+}
+
+.arrows {
+    font-size: small;
+}
+
+.table-data {
+    font-family: 'Roboto';
+    padding-top: 12px;
+    padding-left: 60px;
+
+}
+
+.true {
+    color: rgb(72, 255, 182);
+    font-size: medium;
+    font-weight: 900;
+    padding: 2px 5px 3px 5px;
+    border: 2px solid rgb(72, 255, 182);
+    border-radius: 50%;
 }
